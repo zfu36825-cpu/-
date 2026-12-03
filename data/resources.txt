@@ -1,0 +1,7 @@
+B|B001|C++ Primer|电子工业出版社|128.00|3|0|Stanley B. Lippman|9787121353559
+B|B002|Effective C++|人民邮电出版社|89.00|2|0|Scott Meyers|9787115521292
+B|B003|深入理解计算机系统|机械工业出版社|139.00|2|0|Randal E. Bryant|9787111544937
+M|M001|读者|读者出版传媒|10.00|3|1|12|11
+M|M002|国家地理中文版|华夏地理|30.00|1|0|8|10
+E|E001|C++ 标准库参考手册|cppreference.com|0.00|5|0|https://zh.cppreference.com|12.5
+E|E002|数据结构与算法公开课|中国大学MOOC|0.00|8|0|https://www.icourse163.org|860.0
